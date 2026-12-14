@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACTF Asesorías Contables y Financieras · Asesorías contables, tributarias y financieras en Cali</title>
+<meta name="description" content="ACTF Asesorías Contables y Financieras S.A.S.: asesorías contables, tributarias y financieras para comerciantes, empresas e independientes en Santiago de Cali, Valle del Cauca.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --azul: #12355b;
+    --azul-claro: #1f5a96;
+    --dorado: #c9a227;
+    --texto: #1d2733;
+    --gris: #5b6775;
+    --fondo: #f5f7fa;
+    --blanco: #ffffff;
+    --borde: #e3e8ee;
+    --verde: #1fa855;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Inter", system-ui, sans-serif; color: var(--texto); background: var(--blanco); line-height: 1.6; }
+  a { color: inherit; }
+  .contenedor { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+  header { background: var(--blanco); border-bottom: 1px solid var(--borde); position: sticky; top: 0; z-index: 10; }
+  header .contenedor { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .logo { font-weight: 700; font-size: 1.35rem; color: var(--azul); text-decoration: none; letter-spacing: .5px; }
+  .logo span { color: var(--dorado); }
+  nav a { margin-left: 22px; text-decoration: none; color: var(--gris); font-weight: 500; font-size: .95rem; }
+  nav a:hover { color: var(--azul); }
+  @media (max-width: 640px) { nav { display: none; } }
+
+  .hero { background: linear-gradient(135deg, var(--azul), var(--azul-claro)); color: var(--blanco); padding: 88px 0 80px; }
+  .hero h1 { font-size: clamp(1.9rem, 4.5vw, 2.9rem); line-height: 1.2; max-width: 720px; }
+  .hero p { margin-top: 18px; font-size: 1.12rem; max-width: 620px; opacity: .92; }
+  .botones { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 14px; }
+  .boton { display: inline-block; padding: 13px 24px; border-radius: 8px; font-weight: 600; text-decoration: none; }
+  .boton-whatsapp { background: var(--verde); color: var(--blanco); }
+  .boton-claro { background: rgba(255,255,255,.12); color: var(--blanco); border: 1px solid rgba(255,255,255,.35); }
+
+  section { padding: 72px 0; }
+  .titulo { font-size: 1.8rem; color: var(--azul); }
+  .subtitulo { color: var(--gris); margin-top: 8px; max-width: 640px; }
+
+  .servicios { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 36px; }
+  .servicio { border: 1px solid var(--borde); border-radius: 12px; padding: 24px; background: var(--blanco); }
+  .servicio .num { display: inline-flex; width: 34px; height: 34px; border-radius: 50%; background: var(--fondo); color: var(--azul); font-weight: 700; align-items: center; justify-content: center; }
+  .servicio h3 { margin-top: 14px; font-size: 1.05rem; color: var(--texto); }
+  .servicio p { margin-top: 6px; color: var(--gris); font-size: .95rem; }
+
+  .fondo { background: var(--fondo); }
+  .dos-columnas { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  @media (max-width: 760px) { .dos-columnas { grid-template-columns: 1fr; } }
+  .lista-check { list-style: none; margin-top: 20px; }
+  .lista-check li { padding-left: 30px; position: relative; margin-bottom: 12px; }
+  .lista-check li::before { content: "✓"; position: absolute; left: 0; color: var(--dorado); font-weight: 700; }
+
+  .tarjeta { background: var(--blanco); border: 1px solid var(--borde); border-radius: 12px; padding: 28px; }
+  .dato { display: flex; gap: 14px; margin-bottom: 18px; }
+  .dato:last-child { margin-bottom: 0; }
+  .dato .etiqueta { font-size: .8rem; text-transform: uppercase; letter-spacing: .6px; color: var(--gris); }
+  .dato .valor { font-weight: 600; }
+
+  footer { background: var(--azul); color: rgba(255,255,255,.85); padding: 40px 0; font-size: .92rem; }
+  footer .contenedor { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; }
+  footer strong { color: var(--blanco); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="contenedor">
+    <a class="logo" href="#">ACTF <span>Asesorías</span></a>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="contenedor">
+    <h1>Asesorías contables, tributarias y financieras en Cali</h1>
+    <p>Acompañamos a comerciantes, empresas e independientes para que cumplan sus obligaciones con la DIAN y tengan sus cuentas en orden, sin complicaciones.</p>
+    <div class="botones">
+      <a class="boton boton-whatsapp" href="https://wa.me/573122596691" target="_blank" rel="noopener">Escríbanos por WhatsApp</a>
+      <a class="boton boton-claro" href="#servicios">Ver servicios</a>
+    </div>
+  </div>
+</div>
+
+<section id="servicios">
+  <div class="contenedor">
+    <h2 class="titulo">Nuestros servicios</h2>
+    <p class="subtitulo">Soluciones contables y tributarias para cada etapa de su negocio.</p>
+    <div class="servicios">
+      <div class="servicio"><span class="num">1</span><h3>Contabilidad para empresas</h3><p>Registro contable, conciliaciones y estados financieros al día.</p></div>
+      <div class="servicio"><span class="num">2</span><h3>Contabilidad para personas naturales</h3><p>Llevamos la contabilidad de comerciantes e independientes.</p></div>
+      <div class="servicio"><span class="num">3</span><h3>Declaración de renta</h3><p>Preparación y presentación de la declaración de renta.</p></div>
+      <div class="servicio"><span class="num">4</span><h3>IVA y retención en la fuente</h3><p>Declaraciones periódicas de IVA y retención en la fuente.</p></div>
+      <div class="servicio"><span class="num">5</span><h3>Nómina y seguridad social</h3><p>Liquidación de nómina, prestaciones y aportes a seguridad social.</p></div>
+      <div class="servicio"><span class="num">6</span><h3>Certificados de retención</h3><p>Expedición de certificados de retención en la fuente.</p></div>
+      <div class="servicio"><span class="num">7</span><h3>Creación de empresas y trámites</h3><p>Constitución de empresas y trámites ante la DIAN y la Cámara de Comercio.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros" class="fondo">
+  <div class="contenedor dos-columnas">
+    <div>
+      <h2 class="titulo">Sobre ACTF</h2>
+      <p class="subtitulo">ACTF Asesorías Contables y Financieras S.A.S. es una firma de asesorías contables, tributarias y financieras ubicada en Santiago de Cali, Valle del Cauca. Trabajamos principalmente con comerciantes, brindándoles un acompañamiento cercano y profesional.</p>
+      <ul class="lista-check">
+        <li>Atención personalizada con asesoras expertas</li>
+        <li>Cumplimiento oportuno de las obligaciones tributarias</li>
+        <li>Información clara para tomar mejores decisiones</li>
+      </ul>
+    </div>
+    <div class="tarjeta">
+      <div class="dato"><div><div class="etiqueta">Horario de atención</div><div class="valor">Todos los días, 8:00 a.m. a 5:00 p.m.</div></div></div>
+      <div class="dato"><div><div class="etiqueta">Ubicación</div><div class="valor">Carrera 3 # 11-32, Oficina 321, Cali, Valle del Cauca</div></div></div>
+      <div class="dato"><div><div class="etiqueta">WhatsApp</div><div class="valor"><a href="https://wa.me/573122596691" target="_blank" rel="noopener">+57 312 259 6691</a></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="contenedor dos-columnas">
+    <div>
+      <h2 class="titulo">Contacto</h2>
+      <p class="subtitulo">Escríbanos y con gusto le atenderemos.</p>
+      <div class="botones">
+        <a class="boton boton-whatsapp" href="https://wa.me/573122596691" target="_blank" rel="noopener">Abrir WhatsApp</a>
+      </div>
+    </div>
+    <div class="tarjeta">
+      <div class="dato"><div><div class="etiqueta">Dirección</div><div class="valor">Carrera 3 # 11-32, Oficina 321</div></div></div>
+      <div class="dato"><div><div class="etiqueta">Teléfono</div><div class="valor"><a href="tel:+573114172140">311 417 2140</a> · <a href="tel:+573178878876">317 887 8876</a></div></div></div>
+      <div class="dato"><div><div class="etiqueta">Correo</div><div class="valor"><a href="mailto:nuryhoney@hotmail.com">nuryhoney@hotmail.com</a></div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="contenedor">
+    <div><strong>ACTF ASESORIAS CONTABLES Y FNANCIERAS S.A.S.</strong><br>NIT 902.017.986-3</div>
+    <div>Carrera 3 # 11-32, Oficina 321<br>Santiago de Cali, Valle del Cauca, Colombia</div>
+    <div>© 2026 ACTF ASESORIAS CONTABLES Y FNANCIERAS S.A.S. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+</body>
+</html>
